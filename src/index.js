@@ -1,3 +1,4 @@
+import { dom } from "./dom.js";
 import "./style.css";
 
-console.log("Hello World!");
+dom();

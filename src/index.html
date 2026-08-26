@@ -1,11 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    Hello World!
-</body>
+  </head>
+  <body>
+    <h1>Weather App</h1>
+    <div class="weather-app">
+      <label for="location">Location: </label>
+      <input type="text" name="location" id="location" />
+      <label for="fahrenheit">Fahrenheit</label>
+      <input
+        type="radio"
+        name="temperature"
+        value="fahrenheit"
+        id="fahrenheit"
+      />
+      <label for="celsius">Celsius</label>
+      <input type="radio" name="temperature" value="celsius" id="celsius" />
+      <button>Submit</button>
+    </div>
+    <div class="message-container"></div>
+  </body>
 </html>

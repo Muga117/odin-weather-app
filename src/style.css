@@ -1,4 +1,42 @@
 * {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 50px;
+}
+
+body {
+  background-color: beige;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+input[type="radio"] {
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 15px;
+  background-color: black;
+}
+
+input[type="radio"]:checked {
+  border: 5px solid #800000;
+}
+
+h1 {
+  color: #800000;
+  font-size: 5rem;
+}
+
+.message-container {
+  color: #3d0010;
+}
+
+button,
+input[type="text"] {
+  border: 5px solid #3d0010;
+  border-radius: 15px;
 }
